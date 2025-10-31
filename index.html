@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analisador Léxico</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Analisador Léxico</h1>
+    <p>Trabalho final da disciplina de Linguagens Formais</p>
+
+    <div class="container">
+      <div class="dicionario-manager">
+        <h2>Dicionário de Palavras</h2>
+        <div class="input-group">
+          <input
+            type="text"
+            id="palavraInput"
+            placeholder="Digite uma palavra (a-z)"
+          />
+          <button id="addPalavraBtn">Adicionar Palavra</button>
+        </div>
+        <ul id="listaPalavras"></ul>
+      </div>
+
+      <div class="analisador">
+        <h2>Analisador Léxico</h2>
+        <p>Digite seu texto abaixo. O mesmo será verificado em tempo real.</p>
+        <textarea
+          id="textoInput"
+          rows="5"
+          placeholder="Digite aqui e observe a matriz..."
+        ></textarea>
+        <h3>Tokens Reconhecidos:</h3>
+        <div id="tokensReconhecidos"></div>
+      </div>
+    </div>
+
+    <div class="matriz-container">
+      <h2>Visualização da Matriz de Transição</h2>
+      <div id="matrizAutomato"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
