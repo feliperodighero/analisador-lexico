@@ -1,0 +1,86 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.dicionario-manager, .analisador {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.input-group {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+#palavraInput {
+    flex-grow: 1;
+    padding: 8px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+button.remover {
+    background-color: #ff4d4d;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.matriz-container {
+    margin-top: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #eee;
+}
+
+.highlight-green {
+    background-color: #90ee90;
+    transition: background-color 0.2s;
+}
+
+.highlight-red {
+    background-color: #ffcccb;
+    transition: background-color 0.2s;
+}
