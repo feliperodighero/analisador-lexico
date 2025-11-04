@@ -7,8 +7,11 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <h1>Analisador Léxico</h1>
-    <p>Trabalho final da disciplina de Linguagens Formais</p>
+
+    <div id="title">
+      <h1>Analisador Léxico</h1>
+      <p>Trabalho Discente Efetivo da Disciplina (TDE) de Linguagens Formais</p>
+    </div>
 
     <div class="container">
       <div class="dicionario-manager">
@@ -21,6 +24,7 @@
           />
           <button id="addPalavraBtn">Adicionar Palavra</button>
         </div>
+        <p id="erroPalavra" class="erro-mensagem"></p> <ul id="listaPalavras"></ul>
         <ul id="listaPalavras"></ul>
       </div>
 
@@ -38,7 +42,7 @@
     </div>
 
     <div class="matriz-container">
-      <h2>Visualização da Matriz de Transição</h2>
+      <h2 id="titleh2">Visualização da Matriz de Transição</h2>
       <div id="matrizAutomato"></div>
     </div>
 

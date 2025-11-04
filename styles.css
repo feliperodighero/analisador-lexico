@@ -1,8 +1,25 @@
 body {
     font-family: sans-serif;
     margin: 20px;
-    background-color: #f4f4f4;
+    background-color: #ffffff;
 }
+
+#title{
+    text-align: center;
+}
+
+#title h1{
+    font-size: 50px;
+}
+#titleh2{
+    font-size: 30px;
+    text-align: center;
+}
+
+#title p{
+    font-size: 18px;
+}
+
 
 .container {
     display: flex;
@@ -10,11 +27,13 @@ body {
 }
 
 .dicionario-manager, .analisador {
-    background-color: #ffffff;
+    background-color: #eee;
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     flex: 1;
+    font-size: 18px;
+    border: solid 2px black;
 }
 
 .input-group {
@@ -22,10 +41,23 @@ body {
     margin-bottom: 10px;
 }
 
+#addPalavraBtn{
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 10px;
+    background-color: #bbf1bb;
+    font-size: 15px;
+    border: solid 2px black;
+}
+
 #palavraInput {
+    border-radius: 10px;
     flex-grow: 1;
     padding: 8px;
+    font-size: 15px;
+    border: solid 2px black;
 }
+
 
 ul {
     list-style-type: none;
@@ -40,16 +72,31 @@ li {
 }
 
 button.remover {
-    background-color: #ff4d4d;
+    font-size: 15px;
+    background-color: #f47777;
     color: #ffffff;
-    border: none;
+    border: solid 2px black;
     cursor: pointer;
+    width: 80px;
+    height: 35px;
+    border-radius: 7px;
+}
+
+#addPalavraBtn:hover, 
+button.remover:hover {
+    opacity: 0.8;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 0.2s ease;
 }
 
 textarea {
     width: 100%;
     padding: 10px;
     box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 15px;
+    border: solid 2px black;
 }
 
 .matriz-container {
@@ -83,4 +130,15 @@ th {
 .highlight-red {
     background-color: #ffcccb;
     transition: background-color 0.2s;
+}
+
+.erro-mensagem {
+    color: #d93025;
+    font-size: 15px;
+    margin-top: 5px;
+    display: none;
+}
+
+.erro-mensagem.visible {
+    display: block;
 }
